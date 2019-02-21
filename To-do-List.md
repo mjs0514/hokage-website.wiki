@@ -1,7 +1,7 @@
 1. 게임 프로토타입 만들기
 2. 게임 구체적인 기획서 만들어서 팀원들과 공유하기
 3. 빌드시 성능 위한 작업 고려
-* 코드 스플릿 : https://webpack.js.org/guides/code-splitting/
+* 코드 스플릿(lazy loading) : https://webpack.js.org/guides/code-splitting/
 * splitChunk 공부해서 옵션을 적용해야 할 듯
 
 > CommonsChunkPlugin이 웹팩4에서 optimize 속성의 splitChunks로 이전되었습니다. 
