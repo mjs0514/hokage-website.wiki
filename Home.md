@@ -4,6 +4,6 @@ Welcome to the going wiki!
 
 [[Unity]]
 
-[[서비스 설계]]
+[[서비스 설계 정책]]
 
 [[To do List]]
