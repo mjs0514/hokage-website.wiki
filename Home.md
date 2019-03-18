@@ -6,4 +6,6 @@ Welcome to the going wiki!
 
 [[서비스 설계 정책]]
 
+[[DB 설계 정책]
+
 [[To do List]]
