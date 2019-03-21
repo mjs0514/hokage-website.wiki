@@ -53,6 +53,6 @@ In v4, this roughly translates to…
   }
 }
 ```
-
+2. 인증, 인가 설계(rbac, jwt token, restful api design 등등)
 4. PR 또는 commit message 작성 규칙 만들기 (toast github 참고)
 5. 라이센스 관련 작업 (먼 미래)
